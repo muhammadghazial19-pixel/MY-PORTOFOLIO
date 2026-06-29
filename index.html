@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alghazali - Portfolio</title>
+    
+     <!-- Tailwind CSS CDN  -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+     <!-- AOS Animation Library  -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+     <!-- Google Fonts  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        body {
+            background-color: #0a0a0a;
+            color: #ffffff;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(90deg, #FFD700 0%, #FFA500 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .btn-primary {
+            background-color: #FFD700;
+            color: #000000;
+            font-weight: 600;
+            padding: 12px 32px;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary:hover {
+            background-color: #FFA500;
+            transform: translateY(-2px);
+        }
+        
+        .nav-link {
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        
+        .nav-link:hover {
+            color: #FFD700;
+        }
+        
+        .card-dark {
+            background-color: #1a1a1a;
+            border: 1px solid #2a2a2a;
+            border-radius: 8px;
+            padding: 24px;
+            transition: all 0.3s ease;
+        }
+        
+        .card-dark:hover {
+            border-color: #FFD700;
+            transform: translateY(-4px);
+        }
+        
+        .star-rating {
+            color: #FFD700;
+        }
+        
+        .section-title {
+            font-size: 48px;
+            font-weight: 800;
+            line-height: 1.2;
+        }
+        
+        @media (max-width: 768px) {
+            .section-title {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+<body>
+    
+     <!-- Navigation  -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-black/80 backdrop-blur-md border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center space-x-2">
+                    <div class="w-8 h-8 bg-yellow-400 rounded flex items-center justify-center">
+                        <span class="text-black font-bold text-sm">ZI</span>
+                    </div>
+                    <span class="text-white font-semibold">Portfolio</span>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="nav-link">HOME</a>
+                    <a href="#about" class="nav-link">ABOUT</a>
+                    <a href="#services" class="nav-link">SERVICES</a>
+                    <a href="#portfolio" class="nav-link">PORTFOLIO</a>
+                    <a href="#contact" class="nav-link">CONTACT</a>
+                </div>
+                
+                <button class="md:hidden text-white">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+     <!-- Hero Section  -->
+    <section id="home" class="min-h-screen flex items-center pt-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto w-full">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right">
+                    <p class="text-gray-400 text-sm mb-4 tracking-wider">NOVICE ENGINEER</p>
+                    <h1 class="section-title mb-6">
+                        MUHAMMAD GHAZI ALGHAZALI
+                    </h1>
+                    <div class="flex flex-wrap gap-4 mb-8 text-sm text-gray-400">
+                        <span>UI/UX DESIGN</span>
+                        <span>•</span>
+                        <span>WEB DESIGN</span>
+                        <span>•</span>
+                        <span>DEVELOPMENT</span>
+                        <span>•</span>
+                        <span>WEB DESIGN</span>
+                    </div>
+                    <p class="text-gray-300 mb-8 leading-relaxed max-w-xl">
+                        Welcome to my portfolio! I'm a beginner web developer focused on creating responsive, functional, and user-friendly websites. I'm developing my skills in HTML, CSS, and JavaScript by building various projects as a hands-on application of what I've learned. I'm familiar with tools like Visual Studio Code and Git to maintain a clean and efficient workflow. With a particular interest in front-end development, I focus on how to create engaging visuals while providing an optimal user experience.
+                    </p>
+                     <a href="https://www.instagram.com/__alghazali__/#" target="_blank" class="btn-primary mt-6" style="margin-bottom: 30px; display: inline-block;">
+    DM ME VIA INSTAGRAM
+</a>
+                    
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-6 mt-12">
+                        <div class="card-dark">
+                            <div class="flex items-center space-x-1 mb-2">
+                                <span class="star-rating">★★★★★</span>
+                            </div>
+                            <p class="text-xs text-gray-400">5 Star Rating</p>
+                        </div>
+                        <div class="card-dark">
+                            <div class="flex items-center space-x-1 mb-2">
+                                <span class="star-rating">★★★★★</span>
+                            </div>
+                            <p class="text-xs text-gray-400">Upwork</p>
+                        </div>
+                        <div class="card-dark">
+                            <div class="flex items-center space-x-1 mb-2">
+                                <span class="star-rating">★★★★★</span>
+                            </div>
+                            <p class="text-xs text-gray-400">Fiverr</p>
+                        </div>
+                        <div class="card-dark">
+                            <div class="flex items-center space-x-1 mb-2">
+                                <span class="star-rating">★★★★★</span>
+                            </div>
+                            <p class="text-xs text-gray-400">Freelancer</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div data-aos="fade-left" class="flex justify-center">
+                    <div class="relative">
+                        <img src="foto/foto.jpg" alt="Yaziddev" class="rounded-lg w-full max-w-md h-[500px]">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <!-- About Section with LuminUp  -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-black to-gray-900">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right">
+                    <p class="text-gray-400 text-sm mb-4 tracking-wider">01. About Me</p>
+                    <h2 class="section-title mb-6">
+                        NOVICE ENGINEER<br>
+                
+                    </h2>
+                    <p class="text-gray-300 mb-8 leading-relaxed">
+                        
+                    </p>
+                    <p class="text-gray-300 mb-8 leading-relaxed max-w-xl">
+                        “I’m a novice engineer passionate about technology, problem-solving, and building creative digital experiences. Currently learning and improving my skills in development, design, and modern engineering tools.”
+                        </p>
+                </div>
+                
+                <div data-aos="fade-left" class="relative">
+                    <div class="card-dark p-12">
+                        <a href="https://github.com/muhammadghazial19-pixel"
+     class="text-gray-400 hover:text-yellow-400"
+     target="_blank">
+                        <div class="text-6xl font-bold mb-4 gradient-text">GitHub</div>
+                        <p class="text-gray-400 text-sm">Featured Project</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <!-- About Me Detail Section  -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right" class="order-2 md:order-1">
+                    <img src="foto/pp2.png" alt="About Me" class="rounded-lg w-full h-[500px] object-cover">
+                </div>
+                
+                <div data-aos="fade-left" class="order-1 md:order-2">
+                    <p class="text-gray-400 text-sm mb-4 tracking-wider">02. About Me</p>
+                    <h2 class="section-title mb-6">
+                        Beginner developer<br>
+                        
+                    </h2>
+                    <p class="text-gray-300 mb-8 leading-relaxed">
+                     I’m a beginner developer passionate about technology and creative design.
+Currently learning web development and digital systems.
+Always improving my skills and exploring new ideas in tech.
+                    </p>
+                    <a href="https://wa.me/6289526894413"
+   class="text-gray-400 hover:text-yellow-400"
+   target="_blank">
+                    <button class="btn-primary">CONTACT ME HERE</button>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <!-- Experience Section  -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-black to-gray-900">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12">
+                <div data-aos="fade-right">
+                    <p class="text-gray-400 text-sm mb-4 tracking-wider">03. Experience</p>
+                    <h2 class="text-4xl font-bold mb-8">My Work Experience</h2>
+                    
+                    <div class="space-y-6">
+                        <div class="card-dark flex justify-between items-center">
+                            <div>
+                                <h3 class="text-xl font-semibold mb-1">Designing UI/UX as a beginner</h3>
+                                <p class="text-gray-400 text-sm">UNIVERSITAS JABAL GHAFUR</p>
+                            </div>
+                            <span class="text-yellow-400 font-semibold">2024-UNTIL NOW</span>
+                        </div>
+                        
+                        <div class="card-dark flex justify-between items-center">
+                            <div>
+                                <h3 class="text-xl font-semibold mb-1">Product Designer</h3>
+                                <p class="text-gray-400 text-sm">Tech Startup</p>
+                            </div>
+                            <span class="text-yellow-400 font-semibold">2024-UNTIL NOW</span>
+                        </div>
+                        
+                        <div class="card-dark flex justify-between items-center">
+                            <div>
+                                <h3 class="text-xl font-semibold mb-1">Beginner UX Designer</h3>
+                                <p class="text-gray-400 text-sm">UNIVERSITAS JABAL GHAFUR</p>
+                            </div>
+                            <span class="text-yellow-400 font-semibold">2024-UNTIL NOW</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div data-aos="fade-left">
+                    <p class="text-gray-400 text-sm mb-4 tracking-wider">04. Education</p>
+                    <h2 class="text-4xl font-bold mb-8">My Education</h2>
+                    
+                    <div class="space-y-6">
+                        <div class="card-dark flex justify-between items-center">
+                            <div>
+                                <h3 class="text-xl font-semibold mb-1">Junior high school</h3>
+                                <p class="text-gray-400 text-sm">MTS U NURA</p>
+                            </div>
+                            <span class="text-yellow-400 font-semibold">2016-2019</span>
+                        </div>
+                        
+                        <div class="card-dark flex justify-between items-center">
+                            <div>
+                                <h3 class="text-xl font-semibold mb-1">Senior high school</h3>
+                                <p class="text-gray-400 text-sm">SMK PP SAREE</p>
+                            </div>
+                            <span class="text-yellow-400 font-semibold">2019-2022</span>
+                        </div>
+                        
+                        <div class="card-dark flex justify-between items-center">
+                            <div>
+                                <h3 class="text-xl font-semibold mb-1">Informatics engineering</h3>
+                                <p class="text-gray-400 text-sm">UNIVERSITAS JABAL GHAFUR</p>
+                            </div>
+                            <span class="text-yellow-400 font-semibold">2024-UNTIL NOW</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <!-- Services Section  -->
+    <section id="services" class="py-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="mb-12" data-aos="fade-up">
+                <p class="text-gray-400 text-sm mb-4 tracking-wider">05. Services</p>
+                <h2 class="section-title mb-4">
+                    Experience the Impact of<br>
+                    User-Centered Design
+                </h2>
+                <p class="text-gray-400 max-w-2xl">
+                    I offer comprehensive design services that focus on creating meaningful user experiences and driving business results.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="card-dark" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="text-2xl font-bold">UI/UX Design</h3>
+                        <span class="text-yellow-400 text-3xl">→</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">Creating intuitive and engaging user interfaces that delight users and drive conversions.</p>
+                </div>
+                
+                <div class="card-dark" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="text-2xl font-bold">Web Development</h3>
+                        <span class="text-yellow-400 text-3xl">→</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">Building responsive and performant websites using modern technologies and best practices.</p>
+                </div>
+                
+                <div class="card-dark" data-aos="fade-up" data-aos-delay="300">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="text-2xl font-bold">Branding</h3>
+                        <span class="text-yellow-400 text-3xl">→</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">Developing strong brand identities that resonate with your target audience.</p>
+                </div>
+                
+                <div class="card-dark" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="text-2xl font-bold">Animation Design</h3>
+                        <span class="text-yellow-400 text-3xl">→</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">Creating smooth animations and micro-interactions that enhance user experience.</p>
+                </div>
+                
+                <div class="card-dark" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="text-2xl font-bold">Product Design</h3>
+                        <span class="text-yellow-400 text-3xl">→</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">End-to-end product design from concept to launch, ensuring market success.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <!-- Portfolio Section  -->
+    <section id="portfolio" class="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-black to-gray-900">
+        <div class="max-w-7xl mx-auto">
+            <div class="mb-12" data-aos="fade-up">
+                <p class="text-gray-400 text-sm mb-4 tracking-wider">06. Recent Work</p>
+                <h2 class="section-title mb-4">
+                    Showcasing My Work for<br>
+                    Your Inspiration
+                </h2>
+                <p class="text-gray-400 max-w-2xl">
+                    Explore my latest projects and see how I've helped clients achieve their goals through thoughtful design and development.
+                </p>
+                <a href="https://github.com/muhammadghazial19-pixel" target="_blank" class="btn-primary mt-6" style="margin-bottom: 30px; display: inline-block;">
+    VIEW ALL PROJECTS
+</a>
+                
+            </div>
+            
+            <a href="https://muhammadghazial19-pixel.github.io/MYFLIX/" target="_blank">
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="card-dark group cursor-pointer" data-aos="fade-up" data-aos-delay="100">
+                    <img src="foto/b6c3da77-ce48-4b76-8d8d-3cc932036d51.png">
+                    <h3 class="text-2xl font-bold mb-2 group-hover:text-yellow-400 transition-colors">PROJECT MYFLIX</h3>
+                    <p class="text-gray-400 text-sm">A project that I made like Netflix style</p>
+                </div>
+            </a>
+                <a href="https://muhammadghazial19-pixel.github.io/MONITORING-SUHU-NEW/" target="_blank">
+                <div class="card-dark group cursor-pointer" data-aos="fade-up" data-aos-delay="200">
+                    <img src="foto/1705f52c-80b0-48c5-8f3c-4ffffd953f2d.png" alt="Branding Identity Design" class="w-full rounded-lg mb-4">
+                    <h3 class="text-2xl font-bold mb-2 group-hover:text-yellow-400 transition-colors">Project Disaster-Monitoring</h3>
+                    <p class="text-gray-400 text-sm">A project I made to detect weather in real time</p>
+                </div>
+                </a>
+                <a href="https://muhammadghazial19-pixel.github.io/IDEA-BOARD/" target="_blank">
+                <div class="card-dark group cursor-pointer" data-aos="fade-up" data-aos-delay="200">
+                    <img src="foto/ideaboard poster.png" alt="Branding Identity Design" class="w-full rounded-lg mb-4">
+                    <h3 class="text-2xl font-bold mb-2 group-hover:text-yellow-400 transition-colors">IDEA BOARD</h3>
+                    <p class="text-gray-400 text-sm">A modern productivity dashboard built to simplify idea management and project tracking.</p>
+                </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+     
+
+     <!-- FAQ Section  -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-black to-gray-900">
+        <div class="max-w-4xl mx-auto">
+            <div class="mb-12" data-aos="fade-up">
+                <p class="text-gray-400 text-sm mb-4 tracking-wider">07. FAQs</p>
+                <h2 class="section-title mb-4">
+                    Frequently Asked<br>
+                    Questions
+                </h2>
+            </div>
+            
+            <div class="space-y-4">
+                <div class="card-dark cursor-pointer" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex justify-between items-center">
+                        <h3 class="text-lg font-semibold">What services do you offer?</h3>
+                        <span class="text-yellow-400 text-2xl">+</span>
+                    </div>
+                </div>
+                
+                <div class="card-dark cursor-pointer" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex justify-between items-center">
+                        <h3 class="text-lg font-semibold">How long does a typical project take?</h3>
+                        <span class="text-yellow-400 text-2xl">+</span>
+                    </div>
+                </div>
+                
+                <div class="card-dark cursor-pointer" data-aos="fade-up" data-aos-delay="300">
+                    <div class="flex justify-between items-center">
+                        <h3 class="text-lg font-semibold">What is your design process?</h3>
+                        <span class="text-yellow-400 text-2xl">+</span>
+                    </div>
+                </div>
+                
+                <div class="card-dark cursor-pointer" data-aos="fade-up" data-aos-delay="400">
+                    <div class="flex justify-between items-center">
+                        <h3 class="text-lg font-semibold">Do you work with clients remotely?</h3>
+                        <span class="text-yellow-400 text-2xl">+</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <!-- CTA Section  -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto text-center" data-aos="zoom-in">
+            <h2 class="section-title mb-6">
+                Surround yourself<br>
+                with an expert
+            </h2>
+            <p class="text-gray-400 mb-8 max-w-2xl mx-auto">
+                Ready to transform your digital presence? Let's work together to create something amazing.
+            </p>
+            <a href="https://www.tiktok.com/@_thunderveil_"           
+             <button class="btn-primary">MORE INTERESTING THINGS ABOUT ME HERE</button>
+        </a>
+        </div>
+    </section>
+
+     <!-- Footer  -->
+    <footer id="contact" class="py-12 px-4 sm:px-6 lg:px-8 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-8 h-8 bg-yellow-400 rounded flex items-center justify-center">
+                            <span class="text-black font-bold text-sm">ZI</span>
+                        </div>
+                        <span class="text-white font-semibold">Portfolio</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">Creating exceptional digital experiences through design and development.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#home" class="hover:text-yellow-400">Home</a></li>
+                        <li><a href="#about" class="hover:text-yellow-400">About</a></li>
+                        <li><a href="#services" class="hover:text-yellow-400">Services</a></li>
+                        <li><a href="#portfolio" class="hover:text-yellow-400">Portfolio</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li>UI/UX Design</li>
+                        <li>Web Development</li>
+                        <li>Branding</li>
+                        <li>Product Design</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Contact</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li>muhammadghazial19@gmail.com</li>
+                        <li>+62895-2689-4413</li>
+                        <li>Aceh, INA</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="flex flex-col md:flex-row justify-between items-center pt-8 border-t border-gray-800">
+                <p class="text-gray-400 text-sm mb-4 md:mb-0">© 2026 Alghazali. All rights reserved.</p>
+                <div class="flex space-x-6">
+
+  <!-- WhatsApp -->
+<a href="https://wa.me/6289526894413"
+   class="text-gray-400 hover:text-yellow-400"
+   target="_blank">
+
+  <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+    <path d="M20.52 3.48A11.8 11.8 0 0012.04 0C5.5 0 .16 5.34.16 11.88c0 2.1.55 4.15 1.6 5.96L0 24l6.32-1.66a11.8 11.8 0 005.72 1.46h.01c6.54 0 11.88-5.34 11.88-11.88 0-3.17-1.24-6.15-3.41-8.44zM12.05 21.7a9.8 9.8 0 01-5-1.37l-.36-.21-3.75.98 1-3.66-.24-.38a9.76 9.76 0 01-1.5-5.18c0-5.4 4.4-9.8 9.81-9.8a9.73 9.73 0 016.95 2.88 9.72 9.72 0 012.86 6.92c0 5.41-4.4 9.82-9.77 9.82zm5.38-7.34c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.8-1.67-2.1-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.5-.5-.67-.5h-.57c-.2 0-.52.08-.8.37-.27.3-1.05 1.02-1.05 2.48s1.08 2.87 1.23 3.07c.15.2 2.12 3.23 5.13 4.53.72.3 1.28.48 1.72.62.72.23 1.37.2 1.88.12.57-.08 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.08-.12-.27-.2-.57-.35z"/>
+  </svg>
+
+</a>
+
+  </a>
+
+  <!-- Github -->
+  <a href="https://github.com/muhammadghazial19-pixel"
+     class="text-gray-400 hover:text-yellow-400"
+     target="_blank">
+
+    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M12 .5C5.648.5.5 5.648.5 12a11.5 11.5 0 008
+      10.938c.6.112.82-.262.82-.582
+      0-.288-.01-1.05-.016-2.06-3.338.726-4.042-1.61-4.042-1.61
+      -.546-1.387-1.333-1.757-1.333-1.757-1.09-.745.082-.73.082-.73
+      1.204.084 1.838 1.236 1.838 1.236 1.07 1.835 2.807 1.305
+      3.492.998.108-.775.418-1.305.76-1.605-2.665-.303-5.466-1.333
+      -5.466-5.93 0-1.31.468-2.382 1.236-3.222-.124-.303-.536-1.524.118-3.176
+      0 0 1.008-.322 3.3 1.23a11.52 11.52 0 016 0c2.29-1.552
+      3.296-1.23 3.296-1.23.656 1.652.244 2.873.12 3.176.77.84
+      1.234 1.912 1.234 3.222 0 4.61-2.804 5.624-5.476
+      5.92.43.372.814 1.102.814 2.222 0 1.606-.014 2.902-.014
+      3.296 0 .322.216.698.826.58A11.502 11.502 0 0023.5
+      12C23.5 5.648 18.352.5 12 .5z"/>
+    </svg>
+
+  </a>
+
+  <!-- Instagram -->
+  <a href="https://www.instagram.com/__alghazali__/#"
+     class="text-gray-400 hover:text-yellow-400"
+     target="_blank">
+
+    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M7.75 2C4.57 2 2 4.57 2 7.75v8.5C2 19.43 4.57 22 7.75 22h8.5C19.43 22 22 19.43 22 16.25v-8.5C22 4.57 19.43 2 16.25 2h-8.5zM12 7a5 5 0 100 10 5 5 0 000-10zm6.5-.25a1.25 1.25 0 11-2.5 0 1.25 1.25 0 012.5 0z"/>
+    </svg>
+
+  </a>
+
+</div>
+    </footer>
+
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+        
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
